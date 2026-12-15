@@ -4,3 +4,4 @@ third line of deploying
 fourth line of deploying
 Deployment completed........
 Sprint 2 started
+Revision of Merge and Confilt.
