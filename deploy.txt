@@ -6,5 +6,9 @@ Deployment completed........
 Sprint 2 started
 Revision of Merge and Confilt.
 Another line added revision.
+<<<<<<< HEAD
 ------------------------------
 Merge confilt learning
+=======
+Git merge conflit problem
+>>>>>>> dev1work
